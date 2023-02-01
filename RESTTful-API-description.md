@@ -108,9 +108,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 </details>
 
----
-
-:pencil2: *Write your text here*
+A user can see their time usage by using a client that makes a connection to the database. The user can use the client to input how many hours they have used on an activity, and what the activity was. To see how time has been used in the past, the client can return data from specific periods, such as the past month or year, and give a detailed view on the types of actions the time was used for, e.g. studying, working, sports or leisure. The user can then compare  how their time management has changed over time.
 
 
 
