@@ -130,7 +130,9 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+There are countless time management or time tracking APIs out there. This makes it difficult to find something specifically same as ours, but there are a lot of similarities with the time trackers for work places or time trackers for screen time.
+If we choose one we could take for example https://www.timesheetmobile.com/time-tracking-software-api/ . This API provides a lot of information about the asked employee. API handles login and logout requests to work and creates time sheets from those times. If requested the API returns work hours and more data about the employee from asked time period. There is other functionalities like adding, modifying or deleting employee information.
+This API has similiraties with our API with the different job functions too. You can add certain jobs to certain employees. In our API we can add certain activities to users and log hours to those activities.
 
 ---
 
