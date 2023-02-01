@@ -60,7 +60,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+Hour Tracker API is a very simple API which helps you to track your time usage. You can store your your used hours to Activities. API provides information about your time usage in Daily, Weekly or Monthly basis when requested. The statistics of your time usage are only available to you.
+For the larger structure around the API could be that you can share the activities of your daily life to different social networks. They could also be used in different health applications for example with sleep tracking or general well being applications. Used with these applications there could be information provided what daily activites produce better sleep or feeling better.
+For example in which hours and how much exercise produce better sleep for you.
 
 ---
 
@@ -89,7 +91,8 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+Allows user to track their time usage. There is no connectivity to other users. User only has their own data they have inputted. The tracking is divided to monthly, weekly and daily. Week has seven days in it and Month has 28-31 days in it. Users can skip days weeks or months so there could be 0 or more of each of these saved.
+Tracker should save every day, week and month and hold them as long as user wants(there could be some deadline when the information is deleted but so long that it is not relevant) so that user can analyze time usage in long term. User can ask tracker to provide information from the data it has in couple of different ways. Of course user has to be able to ask information from day or week or month but also be able to compare for example months together. User can also ask the data to be raw data (just hours) or visualized in some sort of a diagram.
 
 ---
 
